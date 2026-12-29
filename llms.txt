@@ -1,0 +1,15 @@
+# Entanglement distillation with limited feedback
+
+Start with README.md for the finite task. Bell fidelity means unconditional overlap, and feedback counts Bob-to-Alice bits in the worst case. Alice-to-Bob classical communication is unrestricted. No extra entanglement is supplied.
+
+## Questions
+
+- What is the state, and why do single-copy filters fail? science/README.md gives the family, noise rectangle and precise statements of Theorems 1 and 2.
+- How does the protocol work? science/protocol.md gives dimension reduction, opposite-parity filtering, recurrence, resource caps and binary implementation.
+- Why do more inputs fail to replace feedback? science/converse.md derives the copy bound, receiver extensions and the flagged transcript proof.
+- What survives at high dimension? science/rate.md proves the supremum formula. The large-block limit precedes the dimension limit. The general positive-rate boundary is open.
+- Which results are inherited? references/RELATED_WORK.md distinguishes the canonical states and earlier qutrit filter from the dimension and communication results. Bibliography in references/references.bib.
+
+## Study and reproduce
+
+Read learning/README.md for the six-level example and bridge to the Horodecki review. learning/MILESTONES.md gives M01–M30. See verification/README.md for the environment and run python3 verification/check.py from the root. The script checks finite instances of the analytical arguments.
