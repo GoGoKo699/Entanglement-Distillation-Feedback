@@ -13,3 +13,6 @@ Start with README.md for the finite task. Bell fidelity means unconditional over
 ## Study and reproduce
 
 Read learning/README.md for the six-level example and bridge to the Horodecki review. learning/MILESTONES.md gives M01–M30. See verification/README.md for the environment and run python3 verification/check.py from the root. The script checks finite instances of the analytical arguments.
+
+Sublinear reports leave the Bell rate unchanged — science/sublinear-reports.md
+At phase-error probability 0.1 and a half-bit broadcast budget per triple the capacity remains 0.30268413473047… Bell pairs per triple. Both 0.40 and 0.48 require linear reports.
