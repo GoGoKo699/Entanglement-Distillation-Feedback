@@ -42,3 +42,9 @@ For M22–M27, consider five possible receivers. The six-level state allows all 
 Now let Bob send a bit. In a thought experiment Alice guesses zero and each receiver marks whether it would have said zero. If only one agrees it could have a perfect pair. The useful bound is on the sum of **excesses above one half** over agreeing receivers. That sum never exceeds one half in expectation. Repeating the argument for one accounts for both possible replies. The [proof](../science/converse.md#one-guessed-transcript) handles arbitrary interaction.
 
 M28–M30 return to the size of the registers. Replacing three rows by any fixed number lets a protocol at that smaller dimension operate on matches. The [rate theorem](../science/rate.md) makes precise how much of its yield survives.
+
+## Sublinear reports leave the Bell rate unchanged
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§3.1 and 6.1 alongside the existing milestones. Fix a padded report and track its probability along every matching branch. Why does exponential decay of the no-report overlap absorb a sublinear report budget?
+
+[Work through the argument](../science/sublinear-reports.md).
